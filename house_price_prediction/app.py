@@ -9,7 +9,11 @@ from sklearn.model_selection import train_test_split
 
 st.set_page_config(page_title="House Price Predictor", page_icon="🏠", layout="wide")
 
-DEFAULT_DATA = "/home/workspace/my-project/house_price_prediction/data/house_prices.csv"
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+DATA_PATH = BASE_DIR / "house_price_prediction" / "data" / "house_prices.csv"
 
 
 @st.cache_data

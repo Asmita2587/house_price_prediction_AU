@@ -18,7 +18,7 @@ DATA_PATH = BASE_DIR / "house_price_prediction" / "data" / "house_prices.csv"
 
 @st.cache_data
 def load_default():
-    return pd.read_csv(DEFAULT_DATA)
+    return pd.read_csv(DATA_PATH)
 
 
 # ---------------- Sidebar ----------------

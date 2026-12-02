@@ -13,7 +13,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 
-DEFAULT_DATA = BASE_DIR / "house_price_prediction" / "data" / "house_prices.csv"
+DATA_PATH = BASE_DIR / "house_price_prediction" / "data" / "house_prices.csv"
 
 
 @st.cache_data
